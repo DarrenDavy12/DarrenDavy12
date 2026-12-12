@@ -20,8 +20,11 @@ Azure DevOps · CI/CD Pipelines · Other cloud provider equivalent tools (AWS, G
 Data Engineering
 
 Python · SQL · PySpark
+<br>
 ETL/ELT Pipeline Design
+<br>
 Data Governance & Security 
+<br>
 Medallion Architecture (Bronze / Silver / Gold)
 
 Supporting Stack
