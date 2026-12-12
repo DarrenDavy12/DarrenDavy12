@@ -3,21 +3,21 @@ Aspiring Data Engineer based in the UK (United Kingdom) — building production-
 I'm self-driven, project-led, currently open to entry-level, junior and mid-level Data Engineering opportunities.
 
 
-📌 Featured Projects
+# 📌 Featured Projects
 
 Check my pinned repositories below — each one includes a full README with architecture diagrams, design decisions, and notes on what I'd improve in a production setting.
 
-📫 Reach me on email: darrendavy05@gmail.com
+#📫 Reach me on email: darrendavy05@gmail.com
 
-🔧 What I Work With and 🔭 currently working on: 
+# 🔧 What I Work With and 🔭 currently working on: 
 
-Cloud & Infrastructure
+# Cloud & Infrastructure
 
 Microsoft Azure — Data Factory, Azure Data Lake, Synapse Analytics, Databricks, Fabric
 Azure Key Vault · RBAC · Managed Identities · Service Principal · Private Endpoints 
-Azure DevOps · CI/CD Pipelines · Other cloud provider equivalent tools (AWS, GCP)
+Familiar with other cloud provider equivalent tools (AWS) · terraform(IaC)
 
-Data Engineering
+# Data Engineering
 
 Python · SQL · PySpark
 <br>
@@ -27,7 +27,7 @@ Data Governance & Security
 <br>
 Medallion Architecture (Bronze / Silver / Gold)
 
-Supporting Stack
+# Supporting Stack
 
 Git & GitHub · Docker · Terraform
 REST APIs · JSON · Parquet
